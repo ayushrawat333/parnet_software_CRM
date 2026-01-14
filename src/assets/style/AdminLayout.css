@@ -1,0 +1,14 @@
+/* ===== MAIN APP LAYOUT ===== */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #f5f7fb;
+}
+
+/* ===== MAIN CONTENT AREA ===== */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-x: hidden;
+}
