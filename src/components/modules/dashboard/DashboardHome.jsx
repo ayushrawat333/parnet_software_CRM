@@ -4,8 +4,12 @@ import {
   FaUserTie,
   FaRupeeSign,
 } from "react-icons/fa";
-import "../../../assets/style/DashboardHome.css"
+import { useSales } from "../../../context/SalesContext.jsx";
+import "../../../assets/style/DashboardHome.css";
+
 const DashboardHome = () => {
+  const { leads, customers } = useSales();
+
   return (
     <div className="dashboard">
       {/* ===== HEADER ===== */}
@@ -21,15 +25,15 @@ const DashboardHome = () => {
             <h4>Total Leads</h4>
             <FaUsers className="card-icon" />
           </div>
-          <p>120</p>
+          <p>{leads.length}</p>
         </div>
 
         <div className="stat-card purple">
           <div className="card-header">
-            <h4>Active Projects</h4>
+            <h4>Total Customers</h4>
             <FaProjectDiagram className="card-icon" />
           </div>
-          <p>18</p>
+          <p>{customers.length}</p>
         </div>
 
         <div className="stat-card orange">
@@ -45,7 +49,7 @@ const DashboardHome = () => {
             <h4>Monthly Revenue</h4>
             <FaRupeeSign className="card-icon" />
           </div>
-          <p>₹4,50,000</p>
+                <p>₹4,50,000</p>
         </div>
       </div>
 
@@ -53,12 +57,36 @@ const DashboardHome = () => {
       <div className="dashboard-content">
         <div className="box">
           <h3>Recent Leads</h3>
-          <div className="box-body">No data available</div>
+          <div className="box-body">
+            {leads.length === 0 ? (
+              "No data available"
+            ) : (
+              <ul>
+                {leads.slice(0, 5).map((lead, index) => (
+                  <li key={index}>
+                    {lead.name} — {lead.status}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
 
         <div className="box">
-          <h3>Project Status</h3>
-          <div className="box-body">No data available</div>
+          <h3>Recent Customers</h3>
+          <div className="box-body">
+            {customers.length === 0 ? (
+              "No data available"
+            ) : (
+              <ul>
+                {customers.slice(0, 5).map((customer, index) => (
+                  <li key={index}>
+                    {customer.name} — {customer.company}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
       </div>
     </div>
@@ -66,3 +94,4 @@ const DashboardHome = () => {
 };
 
 export default DashboardHome;
+ 

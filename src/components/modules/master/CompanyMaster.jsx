@@ -32,9 +32,7 @@ const CompanyMaster = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>Narnets Software</td>
-                <td>info@narnets.com</td>
-                <td>+91 98765 43210</td>
+                <td colSpan="5" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Active</span>
                 </td>

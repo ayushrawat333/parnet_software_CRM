@@ -7,7 +7,6 @@ const AdminLayout = () => {
       <Sidebar />
 
       <div className="main-content">
-        {/* Header can come here later */}
         <Outlet />
       </div>
     </div>

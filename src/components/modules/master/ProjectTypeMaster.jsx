@@ -29,8 +29,7 @@ const ProjectTypeMaster = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>Web Application</td>
-                <td>Website & web-based systems</td>
+                <td colSpan="4" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Active</span>
                 </td>

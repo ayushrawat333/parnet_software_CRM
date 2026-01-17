@@ -15,6 +15,15 @@ import Proposals from "../components/modules/sales/Proposals";
 import Customer from "../components/modules/sales/Customers";
 import Projects from "../components/modules/projects/Projects";
 import Tasks from "../components/modules/tasks/Tasks";
+import Employees from "../components/modules/hrms/Employees";
+import Attendance from "../components/modules/hrms/Attendance";
+import LeaveRequests from "../components/modules/hrms/LeaveRequests";
+import Invoices from "../components/modules/finance/Invoices";
+import Payments from "../components/modules/finance/Payments";
+import Tickets from "../components/modules/support/Tickets";
+import Reports from "../components/modules/Reports"
+import FollowUps from "../components/modules/sales/FollowUps";
+import Opportunities from "../components/modules/sales/Opportunities";
 export default function AppRoutes() {
   return (
     <Routes>
@@ -27,13 +36,23 @@ export default function AppRoutes() {
         <Route path="system/permissions" element={<PerminssionManagement />} />
         <Route path="master/company" element={<CompanyMaster/>}/>
         <Route path="master/project-type" element={<ProjectTypeMaster/>}/>
-          <Route path="master/technology" element={<TechnologyMaster/>}/>
-          <Route path="master/status" element={<StatusMaster/>}/>
-          <Route path="sales/leads" element={<Leads/>}/>
-          <Route path="sales/proposals" element={<Proposals/>}/>
-          <Route path="sales/customers" element={<Customer/>}/>
-           <Route path="projects" element={<Projects/>}/>
-             <Route path="tasks" element={<Tasks/>}/>
+        <Route path="master/technology" element={<TechnologyMaster/>}/>
+        <Route path="master/status" element={<StatusMaster/>}/>
+        <Route path="sales/leads" element={<Leads/>}/>
+        <Route path="sales/proposals" element={<Proposals/>}/>
+        <Route path="sales/customers" element={<Customer/>}/>
+        <Route path="sales/followups" element={<FollowUps/>}/>
+        <Route path="projects" element={<Projects/>}/>
+        <Route path="tasks" element={<Tasks/>}/>
+        <Route path="hrms/employees" element={<Employees/>}/>
+        <Route path="hrms/Attendance" element={<Attendance/>}/>
+        <Route path="hrms/LeaveRequests" element={<LeaveRequests/>}/>
+        <Route path="finance/Invoices" element={<Invoices/>}/>
+        <Route path="finance/Payments" element={<Payments/>}/>
+        <Route path="support/tickets" element={<Tickets/>}/>
+        <Route path="reports" element={<Reports/>}/>
+        <Route path="sales/opportunities" element={<Opportunities/>}/>
+
       </Route>
 
       {/*EMPLOYEE ROUTES*/}

@@ -29,8 +29,7 @@ const PermissionManagement = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>View Users</td>
-                <td>System</td>
+                <td colSpan="4" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Active</span>
                 </td>

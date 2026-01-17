@@ -30,8 +30,7 @@ const StatusMaster = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>Active</td>
-                <td>General</td>
+                <td colSpan="4" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span style={{ color: "green", fontWeight: "600" }}>
                     Green

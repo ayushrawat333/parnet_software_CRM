@@ -33,9 +33,7 @@ const Projects = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>CRM Web App</td>
-                <td>Narnets Software</td>
-                <td>Web Application</td>
+                <td colSpan="6" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Ongoing</span>
                 </td>

@@ -29,8 +29,7 @@ const RoleManagement = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>Admin</td>
-                <td>Full system access</td>
+                <td colSpan="4" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Active</span>
                 </td>

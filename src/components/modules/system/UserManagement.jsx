@@ -32,9 +32,7 @@ const UserManagement = () => {
             <tbody>
               {/* STATIC ROW */}
               <tr>
-                <td>Admin User</td>
-                <td>admin@company.com</td>
-                <td>Admin</td>
+                <td colSpan="5" style={{ textAlign: "center", color: "#999" }}>No data available</td>
                 <td>
                   <span className="status active">Active</span>
                 </td>
